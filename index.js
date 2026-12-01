@@ -9,7 +9,11 @@ const bodyParser = require('body-parser');
 const expressSession = require('express-session')({
   secret: 'secret',
   resave: false,
-  saveUninitialized: false
+  saveUninitialized: true,
+  cookie: {
+    secure: false,   // true would only send the cookie over HTTPS
+    maxAge: 60000    // session cookie expires 60 seconds after login (for testing)
+  }
 });
 
 app.use(bodyParser.json());
