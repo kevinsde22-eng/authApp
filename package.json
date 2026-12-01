@@ -1,0 +1,21 @@
+{
+  "name": "authapp",
+  "version": "1.0.0",
+  "description": "Local authentication with Passport, passport-local-mongoose, Express and MongoDB",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "Wuhao Wang",
+  "license": "ISC",
+  "dependencies": {
+    "body-parser": "^2.4.0",
+    "connect-ensure-login": "^0.1.1",
+    "express": "^5.3.0",
+    "express-session": "^1.19.0",
+    "mongoose": "^8.24.11",
+    "passport": "^0.7.0",
+    "passport-local-mongoose": "^8.0.0"
+  }
+}
